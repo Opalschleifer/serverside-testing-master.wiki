@@ -6,24 +6,24 @@
 As an asynchronous event driven JavaScript runtime, Node is designed to build scalable network applications.
 Open the URL https://nodejs.org/en/ (also bookmarked in the browser) in a new tab. Near the 'Download for macOS (x64)' (or whatever your OS is), click on the version that is marked as 'Recommended For Most Users'. Once the file gets downloaded, double click the installer or package file on it to extract the applications folder (on Mac).  
 
-![serverside-a1-nodejs.png](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-nodejs.png)
+![serverside-a1-nodejs.png](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-nodejs.png)
 
 ### STEP 1:  Download the app
-Open the URL https://github.com/Opalschleifer/serverside-testing (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’. Once the file gets downloaded, double click on it to extract the sample app. You just downloaded a sample react.js application that runs on node. 
+Open the URL https://github.com/Opalschleifer/serverside-testing-master (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’. Once the file gets downloaded, double click on it to extract the sample app. You just downloaded a sample react.js application that runs on node. 
 
-![serverside-a1-download](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-download.png)
+![serverside-a1-download](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-download.png)
 
 ### STEP 2 : Open the app in Brackets
 
 Open the brackets editor from the dock at the bottom of the screen. Select File > Open Folder and pick the 'serverside-testing' folder. This folder that you just downloaded and extracted will likely be under 'Downloads'. 
 
-![serverside-a1-open-folder](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-open-folder.png)
+![serverside-a1-open-folder](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-open-folder.png)
 
-![serverside-a1-select-folder](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-select-folder.png)
+![serverside-a1-select-folder](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-select-folder.png)
 
-After your select the 'serverside-testing', your brackets editor should look similar to this. 
+After your select the 'serverside-testing-master', your brackets editor should look similar to this. 
 
-![serverside-a1-post-selection](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-post-selection.png)
+![serverside-a1-post-selection](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-post-selection.png)
 
 
 ### STEP 3 : Open Terminal
@@ -31,18 +31,18 @@ After your select the 'serverside-testing', your brackets editor should look sim
 Click on the search icon on the top right corner of your screen. This will open spotlight search. Type 'terminal' in the search box and open the 'Terminal' application. 
 
 
-![serverside-a1-spotlight](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-spotlight.png)
+![serverside-a1-spotlight](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-spotlight.png)
 
 
 Once you are inside the Terminal, Type `cd ~/Downloads/serverside-testing-master` to go to the folder that you just downloaded. You can type `ls` to list the files and make sure you are inside the right folder. 
 
-![serverside-a1-terminal-cd](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-terminal-cd.png)
+![serverside-a1-terminal-cd](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-terminal-cd.png)
 
 ### STEP 4 : Run the react application
 
 Type `npm run www` and press enter. You should now see 'Target Node Client React App is Running on Port 5000' as the response. 
 
-![serverside-a1-run-app](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
+![serverside-a1-run-app](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-run-app.png)
 
 If you are seeing any errors, please notify the instructor or a teaching assistant. 
 
@@ -58,7 +58,7 @@ Type the username and password provide on the sheet.
 
 Click on the 'Target' card. You will now be taken to the Target user interface.
 
-![serverside-a1-target-card](https://github.com/Opalschleifer/serverside-testing/blob/master/wiki-images/serverside-a1-target-card.png)
+![serverside-a1-target-card](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-target-card.png)
 
 ### Step 6 : Organize your windows and tabs
 
