@@ -4,7 +4,7 @@
 
 ### STEP 0:  Download the node.js runtime framework 
 As an asynchronous event driven JavaScript runtime, Node is designed to build scalable network applications.
-Open the URL https://nodejs.org/en/ (also bookmarked in the browser) in a new tab. Near the 'Download for macOS (x64)' (or whatever your OS is), click on the version that is marked as 'Recommended For Most Users'. Once the file gets downloaded, double click the installer or package file on it to extract the applications folder (on Mac).  
+Open the URL https://nodejs.org/en/ (also bookmarked in the browser) in a new tab. Near the 'Download for macOS (x64)' (or whatever your OS is), click on the version that is marked as 'Recommended For Most Users'. Once the file gets downloaded, double click the installer or package file on it to extract the applications folder (on Mac). The node.js installer also installs npm, the node.js package manager. We will use it to start our server-side app. 
 
 ![serverside-a1-nodejs.png](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-nodejs.png)
 
@@ -13,7 +13,9 @@ Open the URL https://github.com/Opalschleifer/serverside-testing-master (also bo
 
 ![serverside-a1-download](https://github.com/Opalschleifer/serverside-testing-master/blob/master/wiki-images/serverside-a1-download.png)
 
-### STEP 2 : Open the app in Brackets
+### STEP 2 : Open the app in your code editor; e.g. Adobe Brackets
+
+If you don't have an editor, you can download Adobe Brackets at http://brackets.io/ .
 
 Open the brackets editor from the dock at the bottom of the screen. Select File > Open Folder and pick the 'serverside-testing' folder. This folder that you just downloaded and extracted will likely be under 'Downloads'. 
 
